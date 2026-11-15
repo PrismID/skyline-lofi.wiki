@@ -1,14 +1,13 @@
-This is for producers/artists only! If you are a listener, go to personal use!
+# 🎵 Skyline Artist Submissions
 
-***
+> **Note:** This is for producers/artists only! If you are a listener, head over to the [main application for personal use](https://prismid.github.io/skyline-lofi/).
 
-To upload a song, your track has to include all of the following:
+To upload a song to Skyline, your track **must** include all of the following criteria:
 
-* No lyrics
+* 🚫 **No lyrics** (Instrumental / Lofi beats only)
+* ⏱️ **At least 1 minute, 30 seconds long**
+* © **You own the song**
 
-* At least 1 minute, 30 seconds long.
+If your track meets all of the above requirements, you can submit your song through a [**GitHub Pull Request**](https://github.com/PrismID/skyline-lofi/pulls). The Skyline Sound Team will review your submission before it gets merged!
 
-If your track has all of the following, submit your song through GitHub in Pull Requests. The Skyline Sound Team will review your song!
-
-***
-**IF YOUR SONG DOESNT HAVE ALL THE FOLLOWING, YOU COULD GET BANNED (Pernament or Temporary)!**
+⚠️ **WARNING:** *If your song doesn't meet these requirements or violates submission guidelines, you could face a permanent or temporary ban from submitting tracks!*
